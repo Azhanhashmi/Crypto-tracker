@@ -118,7 +118,7 @@ export const Home = () => {
       )}
 
       <footer className="footer">
-        <p>Data provided by CoinGecko API • Updated every 30 seconds</p>
+        <p>© 2026 Azhan Org. All rights reserved • Updated every 30 seconds</p>
       </footer>
     </div>
   );
